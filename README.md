@@ -1,5 +1,7 @@
 # MNTN Website
 
+[![CI](https://github.com/dixit9232/mntn-website/actions/workflows/ci.yml/badge.svg)](https://github.com/dixit9232/mntn-website/actions/workflows/ci.yml)
+
 A React website for MNTN, built with Vite, Tailwind CSS, and Framer Motion.
 
 ## Local development
